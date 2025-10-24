@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Reporte Asterisk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Registro de Reporte del Proyecto Asterisk</h1>
+        <form id="report-form">
+            <h2>Software y Hardware a Utilizar</h2>
+            <textarea id="software-hardware" placeholder="Describe el equipo y programas que usarás..." required></textarea>
+
+            <h2>Presupuesto del Proyecto</h2>
+            <label for="hardware-cost">Hardware ($)</label>
+            <input type="number" id="hardware-cost" min="0" value="0" required>
+
+            <label for="software-cost">Software y Licencias ($)</label>
+            <input type="number" id="software-cost" min="0" value="0" required>
+
+            <label for="labor-cost">Mano de Obra ($)</label>
+            <input type="number" id="labor-cost" min="0" value="0" required>
+
+            <label for="additional-cost">Costos Adicionales ($)</label>
+            <input type="number" id="additional-cost" min="0" value="0" required>
+
+            <h3 class="total-budget">Presupuesto Total Estimado: $<span id="total-budget">0.00</span></h3>
+
+            <button type="submit">Registrar Reporte</button>
+        </form>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
